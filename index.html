@@ -1,0 +1,145 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>NF Academy – Rahmat Deny Saputra</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+  <link rel="stylesheet" href="https://cdn.datatables.net/1.13.8/css/dataTables.bootstrap5.min.css">
+  <style>
+    :root{--brand:#0d6efd;--brand-dark:#0b5ed7}
+    *{font-family:Poppins,system-ui,-apple-system,Segoe UI,Roboto,"Helvetica Neue",Arial}
+    .card-soft{border:1px solid rgba(0,0,0,.06);box-shadow:0 6px 20px rgba(0,0,0,.06);border-radius:14px}
+    .left-links a{display:block;margin-bottom:.55rem}
+    .left-links a:hover{transform:translateX(3px)}
+    footer{background:linear-gradient(90deg,var(--brand),var(--brand-dark));}
+    .carousel .carousel-item img{aspect-ratio:12/3;object-fit:cover}
+    .navbar-brand img{width:32px;height:32px;border-radius:6px;object-fit:cover}
+  </style>
+</head>
+<body>
+  <!-- Header / Carousel -->
+  <header class="container py-3">
+    <div id="heroCarousel" class="carousel slide rounded overflow-hidden card-soft" data-bs-ride="carousel">
+      <div class="carousel-inner">
+        <div class="carousel-item active"><img src="https://picsum.photos/1400/360?random=61" class="d-block w-100" alt="Banner 1"></div>
+        <div class="carousel-item"><img src="https://picsum.photos/1400/360?random=62" class="d-block w-100" alt="Banner 2"></div>
+        <div class="carousel-item"><img src="https://picsum.photos/1400/360?random=63" class="d-block w-100" alt="Banner 3"></div>
+      </div>
+      <button class="carousel-control-prev" type="button" data-bs-target="#heroCarousel" data-bs-slide="prev">
+        <span class="carousel-control-prev-icon" aria-hidden="true"></span><span class="visually-hidden">Prev</span>
+      </button>
+      <button class="carousel-control-next" type="button" data-bs-target="#heroCarousel" data-bs-slide="next">
+        <span class="carousel-control-next-icon" aria-hidden="true"></span><span class="visually-hidden">Next</span>
+      </button>
+    </div>
+  </header>
+
+  <!-- Navigation -->
+  <nav class="navbar navbar-expand-lg bg-body-tertiary border-top border-bottom">
+    <div class="container">
+      <a class="navbar-brand d-flex align-items-center gap-2" href="#" data-page="home">
+        <img src="assets/logo-nf.png" alt="NF">
+        <span class="fw-bold">NFacademy</span>
+        <span class="badge text-bg-primary">FWD</span>
+      </a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="mainNav">
+        <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+          <li class="nav-item"><a class="nav-link" href="#" data-page="home"><i class="bi bi-house-door"></i> Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="#" data-page="study"><i class="bi bi-journal-bookmark"></i> MyStudy</a></li>
+          <li class="nav-item"><a class="nav-link" href="#" data-page="gallery"><i class="bi bi-images"></i> Gallery</a></li>
+          <li class="nav-item"><a class="nav-link" href="#" data-page="datatables"><i class="bi bi-table"></i> Datatable</a></li>
+          <li class="nav-item"><a class="nav-link" href="#" data-page="login"><i class="bi bi-box-arrow-in-right"></i> Login</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Two columns -->
+  <main class="container my-4">
+    <div class="row g-3">
+      <!-- Left: External links -->
+      <aside class="col-12 col-md-4">
+        <div class="p-3 card-soft h-100">
+          <h5 class="mb-3">Content (Link Eksternal)</h5>
+          <div class="left-links">
+            <a class="link-clean" href="https://nfacademy.id" target="_blank" rel="noopener"><i class="bi bi-link-45deg"></i> nfacademy.id</a>
+            <a class="link-clean" href="https://nurulfikri.ac.id" target="_blank" rel="noopener"><i class="bi bi-link-45deg"></i> nurulfikri.ac.id</a>
+            <a class="link-clean" href="https://getbootstrap.com" target="_blank" rel="noopener"><i class="bi bi-bootstrap"></i> Bootstrap Docs</a>
+            <a class="link-clean" href="https://datatables.net" target="_blank" rel="noopener"><i class="bi bi-table"></i> DataTables</a>
+            <a class="link-clean" href="https://github.com/rahmatdeny" target="_blank" rel="noopener"><i class="bi bi-github"></i> GitHub – Rahmat Deny</a>
+          </div>
+        </div>
+      </aside>
+
+      <!-- Right: Main content – dynamic -->
+      <section class="col-12 col-md-8">
+        <!-- <h5 class="mb-2">Main Content</h5> -->
+        <div id="mainContent" class="card-soft p-3">
+        </div>
+        <!-- <small class="text-muted d-block mt-2">*Semua link internal (menu navbar) dimuat di area ini.</small> -->
+      </section>
+    </div>
+  </main>
+
+  <!-- Footer -->
+  <footer class="text-white py-4 mt-4">
+    <div class="container text-center">
+      <p class="mb-1">&copy; 2025 Rahmat Deny Saputra – Universitas Negeri Surabaya.</p>
+      <div class="d-flex justify-content-center gap-3">
+        <a class="text-white" href="https://rahmatdeny.my.id" target="_blank" rel="noopener">
+          <i class="bi bi-globe2"></i> rahmatdeny.my.id
+        </a>
+        <a class="text-white" href="https://instagram.com/rahmt_dny" target="_blank" rel="noopener">
+          <i class="bi bi-instagram"></i> Instagram
+        </a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+  <script src="https://cdn.datatables.net/1.13.8/js/jquery.dataTables.min.js"></script>
+  <script src="https://cdn.datatables.net/1.13.8/js/dataTables.bootstrap5.min.js"></script>
+  <script>
+    // Simple SPA loader: load partials into #mainContent
+    async function loadPage(page){
+      const map = {home:'partials/home.html',study:'partials/study.html',gallery:'partials/gallery.html',datatables:'partials/datatables.html',login:'partials/login.html'};
+      const url = map[page] || map.home;
+      const res = await fetch(url);
+      const html = await res.text();
+      document.getElementById('mainContent').innerHTML = html;
+
+      // Re-init DataTables if needed
+      const table = document.querySelector('#mainContent table[data-dt="true"]');
+      if(table){
+        new DataTable(table);
+      }
+      // focus heading for a11y
+      const h = document.querySelector('#mainContent h3, #mainContent h2');
+      if(h){ h.setAttribute('tabindex','-1'); h.focus(); }
+    }
+    // nav click handler
+    document.addEventListener('click', (e)=>{
+      const link = e.target.closest('[data-page]');
+      if(link){
+        e.preventDefault();
+        const page = link.getAttribute('data-page');
+        loadPage(page);
+        // collapse navbar on mobile
+        const nav = document.querySelector('#mainNav');
+        if(nav.classList.contains('show')) new bootstrap.Collapse(nav).hide();
+      }
+    });
+    // initial load
+    loadPage('home');
+  </script>
+</body>
+</html>
